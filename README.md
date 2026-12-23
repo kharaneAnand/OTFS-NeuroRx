@@ -375,3 +375,29 @@ At the repository root:
 - The detector identifies changes in its monitored observable features, not harmful receiver-error changes. No alarm is not proof of safety.
 - The detector's current controlled-shift replay did not alarm, so it is not ready for operational model selection.
 - OAMP-DL is the measured performance leader, but model-default state transfer, reliability-based switching, and efficient adaptation/retraining remain future work.
+
+## Acknowledgements
+
+We would like to express our sincere gratitude to **Dr. Suraj Srivastava, IIT Jodhpur**, for his valuable mentorship, guidance, and continuous support throughout this research project.
+
+We also acknowledge **Indian Institute of Technology Jodhpur (IIT Jodhpur)** for providing the academic environment, resources, and support necessary to carry out this research.
+
+## Project Contributors
+
+| Name | Roll Number |
+|---|---|
+| Anand Kharane | B23EE1035 |
+| Aditya Jha | B23EE1082 |
+| Shlok Agarwal | B23EE1096 |
+
+## Contributions & Feedback
+
+We welcome suggestions, discussions, and contributions to improve this project. Feel free to open an issue or submit a pull request.
+
+If you find this repository useful, please consider giving it a ⭐ on GitHub!
+
+---
+
+<p align="center">
+  Developed with ❤️ at IIT Jodhpur
+</p>
